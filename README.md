@@ -123,3 +123,4 @@ SDF stores atoms and bonds only. Free text, arrows, and other drawing objects ar
 Revvity ChemDraw is a trademark of Revvity, Inc. Windows is a trademark of Microsoft Corporation. Feature names, menu paths, and file formats referenced here follow the vendor documentation and may change between releases.
 
 <!-- m:611e4a9f77 -->
+
